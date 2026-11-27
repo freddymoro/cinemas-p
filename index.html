@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cinemas P — Cartelera</title>
+  <meta name="description" content="Cinemas P, cartelera juvenil con los estrenos que se ven hoy en Bogotá.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="orbs" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+  </div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="nav">
+      <a class="logo" href="#inicio">Cinemas <span>P</span></a>
+      <input class="menu-check" type="checkbox" id="menu">
+      <label class="menu-btn" for="menu">
+        <span class="burger" aria-hidden="true"></span>
+        Menú
+      </label>
+      <nav class="nav-links">
+        <a href="#cartelera">Cartelera</a>
+        <a href="#salas">Salas</a>
+        <a href="#combos">Combos</a>
+        <span class="hoy">26 nov</span>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">La función de esta noche</p>
+          <h1>Los Juegos del Hambre <span>Amanecer en la Cosecha</span></h1>
+          <p class="lede">Veinticuatro años antes de Katniss, Haymitch entra a los 50º Juegos. Esta vez cada distrito manda el doble de tributos.</p>
+          <ul class="hero-stats">
+            <li><span>Duración</span><strong>2h 38min</strong></li>
+            <li><span>Clasificación</span><strong>+12</strong></li>
+            <li><span>Director</span><strong>Francis Lawrence</strong></li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="#hunger">Ver funciones</a>
+            <a class="btn btn-ghost" href="#cartelera">Ver cartelera</a>
+          </div>
+        </div>
+        <div class="hero-poster">
+          <img src="assets/hunger-poster.jpg" alt="Póster de Los Juegos del Hambre: Amanecer en la Cosecha">
+        </div>
+      </section>
+
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <p>Acción · Animación · Comedia · Drama · Suspenso · IMAX · Dinamix · Megasala · Onyx · <span>Estrenos</span> ·&nbsp;</p>
+          <p>Acción · Animación · Comedia · Drama · Suspenso · IMAX · Dinamix · Megasala · Onyx · <span>Estrenos</span> ·&nbsp;</p>
+        </div>
+      </div>
+
+      <section class="section" id="cartelera">
+        <header class="section-head">
+          <p class="eyebrow">01 — Cartelera</p>
+          <h2>Lo que se está viendo</h2>
+          <p>Doce títulos de la cartelera de hoy. Elige uno y mira una muestra de horarios en Bogotá.</p>
+        </header>
+
+        <div class="chips">
+          <input type="radio" name="genero" id="f-todas" checked>
+          <label for="f-todas">Todas</label>
+          <input type="radio" name="genero" id="f-accion">
+          <label for="f-accion">Acción</label>
+          <input type="radio" name="genero" id="f-animacion">
+          <label for="f-animacion">Animación</label>
+          <input type="radio" name="genero" id="f-comedia">
+          <label for="f-comedia">Comedia</label>
+          <input type="radio" name="genero" id="f-drama">
+          <label for="f-drama">Drama</label>
+          <input type="radio" name="genero" id="f-suspenso">
+          <label for="f-suspenso">Suspenso</label>
+        </div>
+
+        <div class="grid">
+          <div class="card-rise">
+            <a class="card g-accion" href="#hunger">
+              <div class="card-poster">
+                <img src="assets/hunger-poster.jpg" alt="Póster de Los Juegos del Hambre: Amanecer en la Cosecha">
+                <div class="stickers"><span class="sticker estreno">Estreno</span><span class="sticker imax">IMAX</span></div>
+              </div>
+              <div class="card-body">
+                <p class="meta">Acción · Fantasía · 2h 38min</p>
+                <h3>Los Juegos del Hambre: Amanecer en la Cosecha</h3>
+                <p class="blurb">Haymitch cae en los 50º Juegos. El Capitolio dobló los tributos y sobrevivir sale carísimo.</p>
+                <div class="card-foot"><span class="age">+12</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="card-rise">
+            <a class="card g-accion" href="#avengers">
+              <div class="card-poster">
+                <img src="assets/avengers-poster.jpg" alt="Póster de Avengers: Doomsday">
+                <div class="stickers"><span class="sticker imax">IMAX</span></div>
+              </div>
+              <div class="card-body">
+                <p class="meta">Acción · Fantasía · 2h 31min</p>
+                <h3>Avengers: Doomsday</h3>
+                <p class="blurb">Héroes de tres universos chocan de frente contra una amenaza que puede borrar lo que queda.</p>
+                <div class="card-foot"><span class="age">+12</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="card-rise">
+            <a class="card g-accion" href="#dune">
+              <div class="card-poster">
+                <img src="assets/dune-poster.jpg" alt="Póster de Dune: Parte 3">
+                <div class="stickers"><span class="sticker imax">IMAX</span></div>
+              </div>
+              <div class="card-body">
+                <p class="meta">Ciencia ficción · 2h 46min</p>
+                <h3>Dune: Parte 3</h3>
+                <p class="blurb">Paul reina en Arrakis mientras una guerra en su nombre devora mundos. El Camino Dorado pide un último sacrificio.</p>
+                <div class="card-foot"><span class="age">+12</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="card-rise">
+            <a class="card g-accion g-comedia" href="#cliff">
+              <div class="card-poster">
+                <img src="assets/cliff-poster.jpg" alt="Póster de Las Nuevas Desventuras de Cliff Booth">
+                <div class="stickers"><span class="sticker estreno">Estreno</span><span class="sticker imax">IMAX</span></div>
+              </div>
+              <div class="card-body">
+                <p class="meta">Acción · Comedia · 2h 22min</p>
+                <h3>Las Nuevas Desventuras de Cliff Booth</h3>
+                <p class="blurb">Hollywood, 1977. Cliff ya no es el doble de antes, pero las estrellas lo llaman cuando el lío es demasiado sucio.</p>
+                <div class="card-foot"><span class="age">+15</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="card-rise">
+            <a class="card g-comedia" href="#focker">
+              <div class="card-poster">
+                <img src="assets/focker-poster.jpg" alt="Póster de La Nueva Focker">
+                <div class="stickers"><span class="sticker estreno">Estreno</span></div>
+              </div>
+              <div class="card-body">
+                <p class="meta">Comedia · 1h 45min</p>
+                <h3>La Nueva Focker</h3>
+                <p class="blurb">Greg y Jack vuelven a verse. El círculo de confianza crece y el choque familiar se sale de control.</p>
+                <div class="card-foot"><span class="age">+12</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="card-rise">
+            <a class="card g-animacion g-comedia" href="#gato">
+              <div class="card-poster">
+                <img src="assets/gato-poster.jpg" alt="Póster de El Gato con Sombrero">
+              </div>
+              <div class="card-body">
+                <p class="meta">Animación · Comedia · 1h 31min</p>
+                <h3>El Gato con Sombrero</h3>
+                <p class="blurb">Un gato con demasiado estilo se mete en una casa tranquila y la convierte en un desastre glorioso.</p>
+                <div class="card-foot"><span class="age">+7</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="card-rise">
+            <a class="card g-animacion" href="#hexed">
+              <div class="card-poster">
+                <img src="assets/hexed-poster.jpg" alt="Póster de Hechizo: Bienvenidos a Hexe">
+              </div>
+              <div class="card-body">
+                <p class="meta">Animación · Aventura · 1h 49min</p>
+                <h3>Hechizo: Bienvenidos a Hexe</h3>
+                <p class="blurb">Billie despierta poderes que no pidió y aterriza en un reino de brujas donde su familia esconde un secreto enorme.</p>
+                <div class="card-foot"><span class="age">Todos</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="card-rise">
+            <a class="card g-animacion g-drama" href="#wildwood">
+              <div class="card-poster">
+                <img src="assets/wildwood-poster.jpg" alt="Póster de Wildwood">
+              </div>
+              <div class="card-body">
+                <p class="meta">Animación · Drama · 2h 12min</p>
+                <h3>Wildwood</h3>
+                <p class="blurb">Unos cuervos se llevan al hermano de Prue. Para recuperarlo tiene que cruzar un bosque que no perdona a los de afuera.</p>
+                <div class="card-foot"><span class="age">+12</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="card-rise">
+            <a class="card g-drama" href="#rocky">
+              <div class="card-poster">
+                <img src="assets/rocky-poster.jpg" alt="Póster de Yo Soy Rocky">
+              </div>
+              <div class="card-body">
+                <p class="meta">Drama · 2h 8min</p>
+                <h3>Yo Soy Rocky</h3>
+                <p class="blurb">Stallone todavía no es nadie. Escribe Rocky y apuesta lo único que tiene: él mismo en el papel.</p>
+                <div class="card-foot"><span class="age">+7</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="card-rise">
+            <a class="card" href="#ebenezer">
+              <div class="card-poster">
+                <img src="assets/ebenezer-poster.jpg" alt="Póster de Ebenezer">
+                <div class="stickers"><span class="sticker estreno">Estreno</span></div>
+              </div>
+              <div class="card-body">
+                <p class="meta">Fantasía · 1h 55min</p>
+                <h3>Ebenezer</h3>
+                <p class="blurb">En el Londres de Dickens, tres fantasmas le dan a un hombre amargado una sola noche para no arruinar lo que sigue.</p>
+                <div class="card-foot"><span class="age">+7</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="card-rise">
+            <a class="card g-comedia g-drama" href="#calle">
+              <div class="card-poster">
+                <img src="assets/calle-poster.jpg" alt="Póster de Calle Málaga">
+                <div class="stickers"><span class="sticker estreno">Estreno</span></div>
+              </div>
+              <div class="card-body">
+                <p class="meta">Comedia · Drama · 1h 56min</p>
+                <h3>Calle Málaga</h3>
+                <p class="blurb">En Tánger, una mujer se niega a perder su casa. Entre cajas y recuerdos aparece otra oportunidad.</p>
+                <div class="card-foot"><span class="age">+12</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+
+          <div class="card-rise">
+            <a class="card g-suspenso" href="#bulo">
+              <div class="card-poster">
+                <img src="assets/bulo-poster.jpg" alt="Póster de El Bulo">
+              </div>
+              <div class="card-body">
+                <p class="meta">Suspenso · 1h 29min</p>
+                <h3>El Bulo</h3>
+                <p class="blurb">La noche en que iban a separarse, la ciudad se incendia. Lo que se ocultaban duele más que la calle.</p>
+                <div class="card-foot"><span class="age">+12</span><span class="ver">Ver ficha</span></div>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="salas">
+        <header class="section-head">
+          <p class="eyebrow">02 — Salas</p>
+          <h2>Elige tu sala</h2>
+          <p>Seis puntos en Bogotá para verla en grande, con sonido que se siente y pantalla que no cabe en la casa.</p>
+        </header>
+        <div class="salas">
+          <article class="sala">
+            <p class="sala-tag">Onyx</p>
+            <h3>Andino</h3>
+            <p>Carrera 12 # 82-02, Bogotá</p>
+            <p>Pantalla LED con HDR. La imagen se siente pegada a la butaca.</p>
+          </article>
+          <article class="sala">
+            <p class="sala-tag">IMAX</p>
+            <h3>Centro Mayor</h3>
+            <p>Calle 38 A Sur # 34 D-50, Bogotá</p>
+            <p>Pantalla enorme, láser 4K y un sonido que llena el pecho.</p>
+          </article>
+          <article class="sala">
+            <p class="sala-tag">Megasala</p>
+            <h3>Titan Plaza</h3>
+            <p>Bogotá</p>
+            <p>Dolby Atmos, sala XXL y Dinamix cuando quieres viento y neblina.</p>
+          </article>
+          <article class="sala">
+            <p class="sala-tag">Dinamix</p>
+            <h3>Unicentro</h3>
+            <p>Bogotá</p>
+            <p>La función sale de la pantalla: movimiento, aire y el golpe de la escena.</p>
+          </article>
+          <article class="sala">
+            <p class="sala-tag">Dinamix</p>
+            <h3>Gran Estación</h3>
+            <p>Bogotá</p>
+            <p>En el centro de la ciudad, con efectos para no quedarse quieto.</p>
+          </article>
+          <article class="sala">
+            <p class="sala-tag">2D y 3D</p>
+            <h3>Santa Fe</h3>
+            <p>Bogotá</p>
+            <p>Varias salas para armar el plan: doblada, subtitulada o en 3D.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="combos">
+        <header class="section-head">
+          <p class="eyebrow">03 — Combos</p>
+          <h2>No entres con hambre</h2>
+          <p>Pídelos en la barra. El combo correcto cambia la función.</p>
+        </header>
+        <div class="combos">
+          <article class="combo">
+            <p class="combo-tag">Para uno</p>
+            <h3>Combo Neon</h3>
+            <p>Crispeta mediana y gaseosa. El plan de ir solo y quedarte hasta los créditos.</p>
+          </article>
+          <article class="combo">
+            <p class="combo-tag">Para dos</p>
+            <h3>Combo Dúo</h3>
+            <p>Crispeta grande y dos bebidas. Cuando la fila de los dos ya está decidida.</p>
+          </article>
+          <article class="combo">
+            <p class="combo-tag">Función tarde</p>
+            <h3>Combo After</h3>
+            <p>Nachos con salsa. La tanda de la noche pide algo que cruja.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="footer-brand">Cinemas <span style="color:#f02259">P</span></p>
+      <nav>
+        <a href="#cartelera">Cartelera</a>
+        <a href="#salas">Salas</a>
+        <a href="#combos">Combos</a>
+        <a href="#inicio">Inicio</a>
+      </nav>
+      <p class="legal">Prototipo visual de Cinemas P. Títulos, historias e imágenes promocionales tomados de la cartelera pública de Cine Colombia el 26 de noviembre de 2026. Los horarios son una muestra en Bogotá, no la programación completa de cada sala. Cinemas P no está afiliado a Cine Colombia.</p>
+    </footer>
+
+    <article class="ficha" id="hunger">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/hunger-poster.jpg" alt="Póster de Los Juegos del Hambre: Amanecer en la Cosecha">
+        <div>
+          <p class="eyebrow">Acción · Fantasía · Aventura</p>
+          <h2>Los Juegos del Hambre: Amanecer en la Cosecha</h2>
+          <ul class="datos">
+            <li>2h 38min</li>
+            <li>+12</li>
+            <li>Francis Lawrence</li>
+          </ul>
+          <p class="historia">Veinticuatro años antes de la saga de Katniss, un Haymitch joven es elegido para los 50º Juegos del Hambre, el Segundo Vasallaje. Cada distrito de Panem manda el doble de tributos al Capitolio y la arena no perdona. Sobrevivir tiene un precio que se paga mucho después del último tributo en pie.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>8:10 p.m.</strong><span>2D doblada · Cedritos</span></li>
+            <li><strong>8:30 p.m.</strong><span>2D doblada · Gran Estación</span></li>
+            <li><strong>9:10 p.m.</strong><span>IMAX · Centro Mayor</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="ficha" id="avengers">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/avengers-poster.jpg" alt="Póster de Avengers: Doomsday">
+        <div>
+          <p class="eyebrow">Acción · Fantasía · Aventura</p>
+          <h2>Avengers: Doomsday</h2>
+          <ul class="datos">
+            <li>2h 31min</li>
+            <li>+12</li>
+            <li>Anthony Russo</li>
+          </ul>
+          <p class="historia">Héroes que vienen de tres universos distintos terminan en el mismo camino, y ese camino es un choque. Doomsday no es otra reunión de equipo: es una amenaza que no habían visto y que puede llevarse lo que todavía queda en pie.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>2:00 p.m.</strong><span>3D subtitulada · Andino</span></li>
+            <li><strong>5:30 p.m.</strong><span>3D subtitulada · Andino</span></li>
+            <li><strong>9:00 p.m.</strong><span>3D subtitulada · Andino</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="ficha" id="dune">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/dune-poster.jpg" alt="Póster de Dune: Parte 3">
+        <div>
+          <p class="eyebrow">Acción · Aventura · Ciencia ficción</p>
+          <h2>Dune: Parte 3</h2>
+          <ul class="datos">
+            <li>2h 46min</li>
+            <li>+12</li>
+            <li>Denis Villeneuve</li>
+          </ul>
+          <p class="historia">Diecisiete años después de subir al trono, Paul Atreides reina desde Arrakis mientras la guerra librada en su nombre ha devorado mundos. Atormentado por lo que ve venir, tiene que enfrentar una conspiración y decidir si conserva su humanidad o deja que el caos gane. Chani no reconoce el imperio que él sostiene.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>2:00 p.m.</strong><span>Onyx subtitulada · Andino</span></li>
+            <li><strong>5:30 p.m.</strong><span>Onyx subtitulada · Andino</span></li>
+            <li><strong>9:30 p.m.</strong><span>IMAX · Centro Mayor</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="ficha" id="cliff">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/cliff-poster.jpg" alt="Póster de Las Nuevas Desventuras de Cliff Booth">
+        <div>
+          <p class="eyebrow">Acción · Crimen · Comedia</p>
+          <h2>Las Nuevas Desventuras de Cliff Booth</h2>
+          <ul class="datos">
+            <li>2h 22min</li>
+            <li>+15</li>
+            <li>David Fincher</li>
+          </ul>
+          <p class="historia">Hollywood, verano de 1977. Pasaron ocho años desde que Cliff Booth se cruzó con la familia Manson. Ya no vive de los golpes de doble de acción: atiende un bar, pasa películas y resuelve los problemas sucios de las estrellas. Asesinatos, chantaje y una ciudad que ya no lo necesita, hasta que vuelve a necesitarlo.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>4:00 p.m.</strong><span>IMAX · Centro Mayor</span></li>
+            <li><strong>7:20 p.m.</strong><span>IMAX · Centro Mayor</span></li>
+            <li><strong>10:10 p.m.</strong><span>IMAX · Unicentro</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="ficha" id="focker">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/focker-poster.jpg" alt="Póster de La Nueva Focker">
+        <div>
+          <p class="eyebrow">Comedia</p>
+          <h2>La Nueva Focker</h2>
+          <ul class="datos">
+            <li>1h 45min</li>
+            <li>+12</li>
+            <li>John Hamburg</li>
+          </ul>
+          <p class="historia">Greg Focker y su suegro Jack Byrnes se encuentran otra vez. El círculo de confianza se abre con alguien nuevo y el choque entre generaciones se desarma en público. Ben Stiller, Robert De Niro y Ariana Grande entran al mismo desastre familiar.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>1:50 p.m.</strong><span>2D doblada · Andino</span></li>
+            <li><strong>4:10 p.m.</strong><span>2D doblada · Andino</span></li>
+            <li><strong>9:10 p.m.</strong><span>2D subtitulada · Andino</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="ficha" id="gato">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/gato-poster.jpg" alt="Póster de El Gato con Sombrero">
+        <div>
+          <p class="eyebrow">Animación · Aventura · Comedia</p>
+          <h2>El Gato con Sombrero</h2>
+          <ul class="datos">
+            <li>1h 31min</li>
+            <li>+7</li>
+            <li>Alessandro Carloni</li>
+          </ul>
+          <p class="historia">Un gato astuto, con sombrero y cero respeto por el orden, entra a la casa de dos niños. En una tarde arma un caos de travesuras que la sala no va a poder contener. Es ruidoso, brillante y hecho para reírse en voz alta.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>1:05 p.m.</strong><span>2D doblada · Cedritos</span></li>
+            <li><strong>1:30 p.m.</strong><span>2D doblada · Centro Mayor</span></li>
+            <li><strong>5:00 p.m.</strong><span>2D doblada · Gran Estación</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="ficha" id="hexed">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/hexed-poster.jpg" alt="Póster de Hechizo: Bienvenidos a Hexe">
+        <div>
+          <p class="eyebrow">Animación · Aventura · Comedia</p>
+          <h2>Hechizo: Bienvenidos a Hexe</h2>
+          <ul class="datos">
+            <li>1h 49min</li>
+            <li>Todos</li>
+            <li>Fawn Veerasunthorn</li>
+          </ul>
+          <p class="historia">Billie es impulsiva y no pide permiso. Un accidente despierta poderes que tenía escondidos y la saca del suburbio directo a Hexe, un reino de brujas. Allá la reciben Ms. Quill y Elias Quire, y el secreto de su familia puede cambiar ese mundo para siempre.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>8:30 p.m.</strong><span>2D doblada · Centro Mayor</span></li>
+            <li><strong>8:40 p.m.</strong><span>2D doblada · Gran Estación</span></li>
+            <li><strong>9:05 p.m.</strong><span>2D doblada · Cedritos</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="ficha" id="wildwood">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/wildwood-poster.jpg" alt="Póster de Wildwood">
+        <div>
+          <p class="eyebrow">Animación · Drama</p>
+          <h2>Wildwood</h2>
+          <ul class="datos">
+            <li>2h 12min</li>
+            <li>+12</li>
+            <li>Travis Knight</li>
+          </ul>
+          <p class="historia">Una bandada de cuervos se lleva a Mac, el hermano bebé de Prue. Ella sale de Portland hacia el Bosque Impasable con Curtis, el compañero torpe que igual no la deja sola. Adentro hay animales que hablan, bandidos y una pelea que puede romper el equilibrio del bosque. Si quiere recuperar a su hermano, tiene que arriesgarlo todo.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>2:20 p.m.</strong><span>2D subtitulada · Titan Plaza</span></li>
+            <li><strong>5:40 p.m.</strong><span>2D doblada · Unicentro</span></li>
+            <li><strong>8:50 p.m.</strong><span>2D subtitulada · Andino</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="ficha" id="rocky">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/rocky-poster.jpg" alt="Póster de Yo Soy Rocky">
+        <div>
+          <p class="eyebrow">Drama</p>
+          <h2>Yo Soy Rocky</h2>
+          <ul class="datos">
+            <li>2h 8min</li>
+            <li>+7</li>
+            <li>Peter Farrelly</li>
+          </ul>
+          <p class="historia">Sylvester Stallone es un actor desconocido, sin plata y sin la puerta abierta. Escribe el guion de Rocky y se juega la única oportunidad que tiene: interpretarlo él. La película cuenta esa pelea, la de conseguir el papel de su vida.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>3:40 p.m.</strong><span>2D subtitulada · Calle 100</span></li>
+            <li><strong>6:50 p.m.</strong><span>2D subtitulada · Andino</span></li>
+            <li><strong>9:20 p.m.</strong><span>2D subtitulada · Unicentro</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="ficha" id="ebenezer">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/ebenezer-poster.jpg" alt="Póster de Ebenezer">
+        <div>
+          <p class="eyebrow">Fantasía</p>
+          <h2>Ebenezer</h2>
+          <ul class="datos">
+            <li>1h 55min</li>
+            <li>+7</li>
+            <li>Ti West</li>
+          </ul>
+          <p class="historia">En el Londres de Dickens, un hombre amargado recibe la visita de los fantasmas del pasado, el presente y el futuro. El viaje es sobrenatural y no lo deja esconderse: tiene una noche para mirar lo que hizo mal y pelear por una segunda oportunidad.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>4:30 p.m.</strong><span>2D subtitulada · Andino</span></li>
+            <li><strong>7:10 p.m.</strong><span>2D doblada · Titan Plaza</span></li>
+            <li><strong>9:40 p.m.</strong><span>2D doblada · Santa Fe</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="ficha" id="calle">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/calle-poster.jpg" alt="Póster de Calle Málaga">
+        <div>
+          <p class="eyebrow">Comedia · Drama</p>
+          <h2>Calle Málaga</h2>
+          <ul class="datos">
+            <li>1h 56min</li>
+            <li>+12</li>
+            <li>Maryam Touzani</li>
+          </ul>
+          <p class="historia">Una mujer mayor en Tánger se entera de que su hija quiere vender la casa. Ella pelea por quedarse con sus cosas y con la vida que armó ahí. En ese forcejeo aparecen ilusiones nuevas y un reencuentro con el amor que no tenía en los planes.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>3:10 p.m.</strong><span>2D subtitulada · Andino</span></li>
+            <li><strong>6:00 p.m.</strong><span>2D subtitulada · Gran Estación</span></li>
+            <li><strong>8:40 p.m.</strong><span>2D subtitulada · Calle 100</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+
+    <article class="ficha" id="bulo">
+      <div class="ficha-top"><a class="ficha-cerrar" href="#cartelera">Cerrar</a></div>
+      <div class="ficha-grid">
+        <img src="assets/bulo-poster.jpg" alt="Póster de El Bulo">
+        <div>
+          <p class="eyebrow">Suspenso</p>
+          <h2>El Bulo</h2>
+          <ul class="datos">
+            <li>1h 29min</li>
+            <li>+12</li>
+            <li>Felipe Cano</li>
+          </ul>
+          <p class="historia">Eligieron esa noche para separarse y, justo entonces, la ciudad estalla. Obligados a seguir juntos mientras afuera todo arde, descubren que los secretos que se guardaban son más peligrosos que la calle. Duele más lo que imaginan que lo que de verdad pasó.</p>
+          <h3>Funciones en Bogotá</h3>
+          <p class="nota">Muestra de funciones. No es la cartelera completa de cada sala.</p>
+          <ul class="horarios">
+            <li><strong>5:15 p.m.</strong><span>2D doblada · Embajador</span></li>
+            <li><strong>7:30 p.m.</strong><span>2D doblada · Metrópolis</span></li>
+            <li><strong>9:45 p.m.</strong><span>2D doblada · Galerías</span></li>
+          </ul>
+        </div>
+      </div>
+    </article>
+  </div>
+</body>
+</html>
